@@ -84,9 +84,12 @@ javac -d out src/*.java
 java -cp out Main
 ```
 
+
 ## 6. Screenshots
 
-Program output screenshot will be added here.
+Program output:
+
+![Program Output](docs/screenshots/output.png)
 
 ## 7. Reflection
 
